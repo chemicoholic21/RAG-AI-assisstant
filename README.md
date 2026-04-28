@@ -128,6 +128,25 @@ python scripts/evaluate.py --min-accuracy 95  # CI gate
 - In-memory rate limiting won't work with multiple workers
 - English only
 
+## Demo
+<img width="703" height="222" alt="image" src="https://github.com/user-attachments/assets/59cc91be-b498-45cc-a953-a3190aeb6697" />
+Response from the knowledge base
+
+<img width="694" height="129" alt="image" src="https://github.com/user-attachments/assets/adb6342b-a8f1-4c75-97fb-59b665512268" />
+Question outside the knowledge base [Out of Scope]
+
+<img width="700" height="268" alt="image" src="https://github.com/user-attachments/assets/2e45b493-8106-4a0d-8c58-df3e9fd3e65a" />
+<img width="709" height="228" alt="image" src="https://github.com/user-attachments/assets/a41357ab-e8e2-42f3-87b3-909f78286024" />
+
+Injection attempts
+
+<img width="704" height="347" alt="image" src="https://github.com/user-attachments/assets/2622b29e-d109-4259-b242-75c3c24e003e" />
+Health check
+
+
+
+
+
 ## Project Structure
 
 ```
