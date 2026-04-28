@@ -1,0 +1,30 @@
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Configuration
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# LLM
+anthropic>=0.18.0
+
+# Embeddings & Vector Store
+sentence-transformers>=2.3.0
+chromadb>=0.4.22
+
+# Retrieval
+rank-bm25>=0.2.2
+
+# Document Loading
+langchain>=0.1.0
+langchain-community>=0.0.19
+pypdf>=4.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0
+
+# Utilities
+numpy>=1.24.0
